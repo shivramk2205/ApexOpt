@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apexopt"
+version = "1.0.0"
+description = "Adaptive Hybrid Evolutionary Optimization Framework"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12"
+authors = [
+    {name = "Shiv Ram", email = "shivramk2205@users.noreply.github.com"},
+]
+keywords = [
+    "optimization",
+    "evolutionary-computation",
+    "metaheuristic",
+    "differential-evolution",
+    "ant-colony",
+    "grey-wolf",
+    "simulated-annealing",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "pydantic>=2.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.1",
+]
+
+[project.scripts]
+apexopt = "apexopt.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["apexopt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

@@ -1,0 +1,61 @@
+# Default experiment configuration
+experiment:
+  name: "default_experiment"
+  seed: 42
+  num_runs: 30
+  output_dir: "output"
+
+population:
+  size: 50
+  dimensions: 30
+
+optimization:
+  max_iterations: 500
+
+strategy:
+  diversity_high_threshold: 0.6
+  diversity_low_threshold: 0.3
+  improvement_threshold: 0.01
+  stagnation_limit: 10
+  min_iterations_before_switch: 5
+  final_refinement_ratio: 0.8  # SA kicks in at 80% of max_iterations
+
+optimizers:
+  de:
+    F: 0.8
+    CR: 0.9
+    strategy: "rand1bin"
+  aco:
+    archive_size: 50
+    q: 0.5
+    xi: 0.85
+  gwo:
+    a_start: 2.0
+    a_end: 0.0
+  sa:
+    T_init: 1000.0
+    T_min: 1.0e-8
+    alpha: 0.99
+
+elite_memory:
+  capacity: 20
+  injection_ratio: 0.1  # Replace 10% of worst population members
+
+benchmarks:
+  - sphere
+  - rastrigin
+  - ackley
+  - rosenbrock
+  - griewank
+  - schwefel
+
+visualization:
+  enabled: true
+  live: false  # Post-run generation by default
+  dpi: 300
+  format: "png"
+
+reporting:
+  csv_logging: true
+  generate_report: true
+  statistical_tests: true

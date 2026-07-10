@@ -1,0 +1,23 @@
+ApexOpt — Adaptive Hybrid Evolutionary Optimization Framework
+=============================================================
+
+Copyright (c) 2026 Shiv Ram (https://github.com/shivramk2205)
+
+Original Algorithm & Framework
+------------------------------
+The ApexOpt adaptive strategy selection algorithm — the rule-based engine
+that dynamically switches between Differential Evolution, Ant Colony
+Optimization, Grey Wolf Optimizer, and Simulated Annealing based on
+real-time population diagnostics (diversity, variance, improvement rate,
+and stagnation) — was designed and implemented by Shiv Ram.
+
+When using, citing, or building upon this work, please attribute:
+
+  Shiv Ram. ApexOpt: Adaptive Hybrid Evolutionary Optimization Framework.
+  https://github.com/shivramk2205/ApexOpt
+
+Third-Party Algorithms
+----------------------
+Individual optimizers implement well-known metaheuristics from the
+scientific literature (DE, ACO-R, GWO, SA). ApexOpt's contribution is the
+adaptive orchestration layer and the diagnostic-driven selection rules.
