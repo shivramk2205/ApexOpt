@@ -6,7 +6,6 @@
 
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![CI](https://github.com/shivramk2205/ApexOpt/actions/workflows/ci.yml/badge.svg)](https://github.com/shivramk2205/ApexOpt/actions)
 [![Stars](https://img.shields.io/github/stars/shivramk2205/ApexOpt?style=social)](https://github.com/shivramk2205/ApexOpt)
 
 *Learn how to build an intelligent optimizer that switches between DE, ACO, GWO, and SA in real time.*
